@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TinyCreations · Me, Myself &amp; Time</title>
+<meta name="description" content="Me, Myself & Time: a time-loop puzzle game for Android. Loop back in time and team up with your past selves to escape 130 rooms through history.">
+<link rel="icon" href="img/icon.png">
+<style>
+  :root { --bg: #16204a; --panel: #1e2a5c; --text: #e9ecf5; --dim: #aeb6d6; --gold: #ffd43b; --cyan: #7fe3ff; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  a { color: var(--cyan); }
+  .wrap { max-width: 920px; margin: 0 auto; padding: 0 20px; }
+  header { padding: 22px 0; display: flex; align-items: center; gap: 12px; }
+  header img { width: 40px; height: 40px; border-radius: 10px; }
+  header strong { font-size: 20px; letter-spacing: .5px; }
+  .banner { width: 100%; border-radius: 18px; display: block; }
+  h1 { font-size: 34px; margin: 34px 0 6px; }
+  .tag { color: var(--gold); font-weight: 600; margin: 0 0 18px; }
+  .soon { display: inline-block; background: var(--panel); border: 1px solid #34408a; border-radius: 12px; padding: 10px 16px; color: var(--dim); }
+  .shots { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin: 30px 0; }
+  .shots img { width: 100%; border-radius: 14px; box-shadow: 0 8px 24px rgba(0,0,0,.35); }
+  ul { padding-left: 20px; }
+  footer { margin: 50px 0 0; padding: 24px 0 40px; border-top: 1px solid #2c3770; color: var(--dim); font-size: 15px; }
+  footer a { margin-right: 18px; }
+  @media (max-width: 600px) { .shots { grid-template-columns: 1fr 1fr; } .shots img:last-child { display: none; } h1 { font-size: 28px; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header><img src="img/icon.png" alt=""><strong>TinyCreations</strong></header>
+
+  <img class="banner" src="img/banner.png" alt="Me, Myself & Time: a time-loop puzzle through history">
+
+  <h1>Me, Myself &amp; Time</h1>
+  <p class="tag">You are your own best teammate.</p>
+  <p>Plan your moves, step on the time portal and loop back in time. Your past self repeats every move you
+  made, while you make a brand new plan. Hold doors open for your future self, send a past self ahead to
+  clear the way, and walk out together. But bump into yourself and you cause a <strong>paradox</strong>.</p>
+  <ul>
+    <li>130 hand-checked rooms, from the Stone Age to the 2020s</li>
+    <li>Up to three past selves working together</li>
+    <li>No timers, no lives, no energy: think as long as you like</li>
+    <li>Optional hints, and a star for every room solved without them</li>
+    <li>Plays offline · English and Dutch</li>
+  </ul>
+  <p><span class="soon">Coming soon to Google Play</span></p>
+
+  <div class="shots">
+    <img src="img/shot1.png" alt="A room in Ancient Egypt">
+    <img src="img/shot2.png" alt="A room in the 80s, with a past self">
+    <img src="img/shot3.png" alt="A room in the 2020s">
+  </div>
+
+  <footer>
+    <a href="privacy.html">Privacy policy</a>
+    <a href="mailto:tinycreationsgames@gmail.com">tinycreationsgames@gmail.com</a>
+    <p>© 2026 TinyCreations</p>
+  </footer>
+</div>
+</body>
+</html>
